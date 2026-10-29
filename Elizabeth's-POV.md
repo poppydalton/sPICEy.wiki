@@ -1,0 +1,3 @@
+originally my mongo website https://elizabeth.barrycumbie.com/ wasn't working properly but after talking to Dr.Cumbie we discovered that with the amount of times I updated the code it was attempting to run the same way with the old code instead of the new code. using the command `pm2 restart all --update-env` it restarted the entirety of the code making it work the same as my render.
+
+(more to be added later)
