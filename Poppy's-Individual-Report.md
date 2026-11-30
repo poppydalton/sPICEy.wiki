@@ -18,7 +18,7 @@ I had to make decisions about how to organize and word the README, issues, and m
 
 ## 5. Experience + Reflection
 
-This project helped me understand how important organization, communication, and documentation are in software development. I learned that being an editor involves more than writing; it also means helping the team stay organized and keeping project information accurate.
+This project helped me understand how important organization, communication, and documentation are in software development. I learned that being an editor involves more than writing, it also means helping the team stay organized and keeping project information accurate.
 
 ## Evidence
 
