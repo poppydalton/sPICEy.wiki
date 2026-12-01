@@ -1,13 +1,13 @@
 # Isabella O'Rear — Individual Experience Report
 
 ## 1. My Contribution
-On [PepTalk](https://github.com/poppydalton/sPICEy), I worked as an Editor to keep our GitHub repo clean, organized, and easy to navigate. I helped draft, organize, and edit our README, issues, and milestones often working side by side with my partner as she pushed the commits and published the issues to the repo so that everyone had clear tasks and deadlines to follow. I showed up to all of the team meetings, chimed in during planning talks, and jumped in to help with code whenever an extra hand was needed. 
+On [PepTalk](https://github.com/poppydalton/sPICEy), I worked as an Editor to keep our GitHub repo clean, organized, and easy to navigate. I helped draft, organize, and edit our README, issues, and milestones often working side by side with my partner, Poppy as she pushed the commits and published the issues to the repo. I showed up to all of the team meetings, chimed in during planning, and jumped in to help with code whenever an extra help was needed. 
 
 ## 2. Independent Learning
-Doing this project gave me real practice using GitHub as a project tracking tool, not just a place to store files. I got much faster at writing Markdown, breaking work down into trackable issues, and using milestones to keep a group on schedule from start to finish. 
+Doing this project gave me real practice using GitHub as a project tracking tool, not just a place to store files. I got much faster at writing Markdown, breaking work down into readable issues, and using milestones to keep a group on schedule from start to finish. 
 
 ## 3. Challenge + Response
-Since our app evolved as we built it, one of the trickiest parts was keeping the README, issues, and milestones from falling behind our actual code or missing anything from the rubric. Whenever our plans shifted, I went back through the assignment guidelines and updated our repo pages so nothing looked outdated or confusing. Having a partner editor also helped as Poppy helped make challenges easier to get through. 
+Since our app evolved as we built it, one of the trickiest parts was keeping the README, issues, and milestones from falling behind our actual code or missing anything from the rubric. Whenever our plans shifted, I went back through the assignment guidelines and updated our repo pages so nothing looked outdated or confusing. Having a partner editor really helped. Poppy was a great partner! 
 
 ## 4. Decision + Judgment
 A big part of my role was deciding how to lay out information so anyone opening our repository for the first time could immediately see what PepTalk does and how far along we were. I also had to be careful when labeling what was fully finished versus what was still being worked on so our progress stayed realistic.
@@ -28,5 +28,5 @@ I used AI as a quick drafting helper to smooth out rough sentences and check the
 
 ## Resume / Interview
 * **Resume bullet:** Organized GitHub repository documentation and task tracking for a team web project, building out the README, issues, and milestones while supporting development as needed.
-* **30-second explanation:** PepTalk is a pepper discovery app where users can look up different pepper varieties and compare how spicy they are, add recipes and learn new facts. I worked as an Editor on the team—organizing our GitHub README, issues, and milestones, contributing to team planning meetings, and helping out with code whenever needed.
+* **30-second explanation:** PepTalk is a pepper discovery app where users can look up different pepper varieties and compare how spicy they are, add recipes and learn new facts. I worked as an Editor on the team organizing our GitHub README, issues, and milestones, contributing to team planning meetings, and helping out with code whenever needed.
 * **My role:** GitHub Editor
