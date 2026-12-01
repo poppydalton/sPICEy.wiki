@@ -1,4 +1,4 @@
-# Poppy Dalton — Individual Experience Report
+# Poppy Dalton's Individual Experience Report
 
 ## 1. My Contribution
 
