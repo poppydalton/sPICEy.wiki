@@ -1,7 +1,7 @@
 # Isabella O'Rear — Individual Experience Report
 
 ## 1. My Contribution
-On [PepTalk](https://github.com/poppydalton/sPICEy), I worked as an Editor to keep our GitHub repo clean, organized, and easy to navigate. I helped build out and maintain our README, issues, and milestones so everyone had clear tasks and deadlines to follow. Along with managing the repo side of things, I showed up to team meetings, chimed in during planning talks, and jumped in to help with code whenever an extra hand was needed. 
+On [PepTalk](https://github.com/poppydalton/sPICEy), I worked as an Editor to keep our GitHub repo clean, organized, and easy to navigate. I helped draft, organize, and edit our README, issues, and milestones—often working side-by-side with my partner as she pushed the commits and published the issues to the repo—so everyone had clear tasks and deadlines to follow. I showed up to all of the team meetings, chimed in during planning talks, and jumped in to help with code whenever an extra hand was needed. 
 
 ## 2. Independent Learning
 Doing this project gave me real practice using GitHub as a project-tracking tool, not just a place to store files. I got much faster at writing Markdown, breaking work down into trackable issues, and using milestones to keep a group on schedule from start to finish. 
@@ -24,7 +24,7 @@ This project made it clear that a group coding project only runs smoothly when t
 - [My GitHub Commits](https://github.com/poppydalton/sPICEy/commits/main/?author=isabellaorear31-design)
 
 ## AI
-I used AI as a quick drafting helper to smooth out rough sentences and check the flow of our README, issues, and milestones. Even though it saved time on wording, it sometimes added generic details that didn't match our app or the assignment prompt—so I edited every section myself to make sure it stayed true to our actual work.
+I used AI as a quick drafting helper to smooth out rough sentences and check the flow of our README, issues, and milestones. Even though it saved time on wording, it sometimes added generic details that didn't match our app or the assignment prompt—so I edited every section myself to make sure it stayed true to our actual work. After editing, I still needed to understand how GitHub Markdown formatting and relative repository links worked, as well as double-check the exact rubric requirements so our documentation and evidence links were set up properly.
 
 ## Resume / Interview
 * **Resume bullet:** Organized GitHub repository documentation and task tracking for a team web project, building out the README, issues, and milestones while supporting development as needed.
